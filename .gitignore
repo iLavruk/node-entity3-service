@@ -1,0 +1,8 @@
+node_modules
+coverage
+dist
+.env
+.jest-cache
+.jest-test-results.json
+*.log
+.DS_Store
